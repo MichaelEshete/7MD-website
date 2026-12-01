@@ -40,5 +40,12 @@
       "path": "/api/cron/scrub",
       "schedule": "0 3 * * *"
     }
+  ],
+  "redirects": [
+    {
+      "source": "/shell.html",
+      "destination": "/",
+      "permanent": true
+    }
   ]
 }
