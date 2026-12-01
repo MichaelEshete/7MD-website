@@ -55,5 +55,12 @@ module.exports = {
     pass: env.SMTP_PASS || '',
     from: env.MAIL_FROM || '',
     to: env.NOTIFY_TO || '',
+    // EmailJS (https://www.emailjs.com). When these are set, they are used instead of SMTP.
+    emailjs: {
+      serviceId: env.EMAILJS_SERVICE_ID || '',
+      templateId: env.EMAILJS_TEMPLATE_ID || '',
+      publicKey: env.EMAILJS_PUBLIC_KEY || '',
+      privateKey: env.EMAILJS_PRIVATE_KEY || '',
+    },
   },
 };

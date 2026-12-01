@@ -60,5 +60,12 @@ docker compose --profile https up -d --build    # plus Caddy with automatic HTTP
 `vercel.json` serves the React build from Vercel's CDN and runs the Express app (`api/index.js`) as one
 serverless function. MongoDB must be hosted (e.g. MongoDB Atlas, free tier). In the Vercel project settings
 set these environment variables: `MONGODB_URI`, `ADMIN_PASSWORD`, `SESSION_SECRET`, `CRON_SECRET`,
-`SITE_URL` (the final https address), and optionally the `SMTP_*`, `MAIL_FROM`, `NOTIFY_TO` values.
+`SITE_URL` (the final https address), and for email notifications the `EMAILJS_*` values (or `SMTP_*`).
 A daily Vercel Cron job erases visitor IPs older than `RETENTION_DAYS`.
+
+## Email notifications (EmailJS)
+
+The server calls the EmailJS REST API after each enquiry is saved, so the keys never reach the browser.
+Set `EMAILJS_SERVICE_ID`, `EMAILJS_TEMPLATE_ID`, `EMAILJS_PUBLIC_KEY` and `EMAILJS_PRIVATE_KEY`, and in
+EmailJS → Account → Security switch on "Allow EmailJS API for non-browser applications".
+Template variables: `{{ref}} {{name}} {{org}} {{email}} {{reply_to}} {{interest}} {{message}} {{page}}`.
