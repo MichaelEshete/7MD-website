@@ -4,7 +4,7 @@ import { Arrow, Status, btnClass } from './ui.jsx';
 import { INTERESTS, LIMITS } from '../content/plan.js';
 import { postEnquiry } from '../lib/api.js';
 
-const field = 'rounded-sm border-[1.5px] border-transparent bg-paper px-3.5 py-3 text-base text-ink caret-green placeholder:text-muted focus:outline-3 focus:outline-offset-1 focus:outline-ochre user-invalid:border-error-line user-invalid:outline-error-line';
+const field = 'rounded-sm border-[1.5px] border-transparent bg-paper px-3.5 py-3 text-base text-ink caret-green-ink placeholder:text-muted focus:outline-3 focus:outline-offset-1 focus:outline-ochre user-invalid:border-error-line user-invalid:outline-error-line';
 const label = 'flex flex-col gap-1.5 text-[.92rem] font-semibold text-on-forest';
 
 export default function Contact() {

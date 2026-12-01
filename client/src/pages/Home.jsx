@@ -51,12 +51,12 @@ export default function Home() {
               </div>
               <div className="flex items-baseline justify-between gap-4 border-b border-line pb-3">
                 <h3 className="text-[1.6rem]">{p.name}</h3>
-                <span className="font-display text-[clamp(2.2rem,4vw,3.2rem)] leading-none font-extrabold tracking-[-.03em] text-green">
+                <span className="font-display text-[clamp(2.2rem,4vw,3.2rem)] leading-none font-extrabold tracking-[-.03em] text-green-ink">
                   {p.pct}<small className="ml-1.5 text-base font-semibold tracking-normal text-muted">{p.amount}</small>
                 </span>
               </div>
               <p className="max-w-[52ch] text-muted">{p.text}</p>
-              <span className="inline-flex items-center gap-2 font-bold text-forest">
+              <span className="inline-flex items-center gap-2 font-bold text-forest-ink">
                 Open {p.name} <Icon name="arrow" className="size-[18px] transition-transform duration-[250ms] ease-loom group-hover:translate-x-1" />
               </span>
             </Link>
@@ -83,7 +83,7 @@ export default function Home() {
 
       <Section tight>
         <SectionHead title="The plan behind the company" />
-        <ul data-reveal="rv" className="border-t-[1.5px] border-forest">
+        <ul data-reveal="rv" className="border-t-[1.5px] border-forest-ink">
           {EXPLORE.map((e) => (
             <li key={e.to}>
               <Link
@@ -95,7 +95,7 @@ export default function Home() {
                 </span>
                 <h3 className="text-[1.4rem]">{e.title}</h3>
                 <p className="col-start-2 text-muted md:col-start-auto">{e.text}</p>
-                <Icon name="arrow" className="col-start-3 row-span-2 row-start-1 text-forest transition-transform duration-[250ms] ease-loom group-hover:translate-x-1 md:col-start-auto md:row-span-1 md:row-start-auto" />
+                <Icon name="arrow" className="col-start-3 row-span-2 row-start-1 text-forest-ink transition-transform duration-[250ms] ease-loom group-hover:translate-x-1 md:col-start-auto md:row-span-1 md:row-start-auto" />
               </Link>
             </li>
           ))}

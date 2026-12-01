@@ -26,11 +26,11 @@ export function Wordmark({ onDark = false }) {
   return (
     <span className="flex flex-col leading-none">
       <span className="font-display text-[1.6rem] font-extrabold leading-[.95] tracking-[-.01em]">
-        <b className={onDark ? 'text-on-forest' : 'text-navy'}>7</b>
-        <b className={onDark ? 'text-logo-green-light' : 'text-logo-green'}>M</b>
-        <b className={onDark ? 'text-ochre' : 'text-logo-gold'}>D</b>
+        <b className={onDark ? 'text-on-forest' : 'text-navy dark:text-on-forest'}>7</b>
+        <b className={onDark ? 'text-logo-green-light' : 'text-logo-green dark:text-logo-green-light'}>M</b>
+        <b className={onDark ? 'text-ochre' : 'text-logo-gold dark:text-ochre'}>D</b>
       </span>
-      <span className={`mt-1 text-[.6rem] font-semibold uppercase leading-none tracking-[.34em] ${onDark ? 'text-on-forest-2' : 'text-navy'}`}>
+      <span className={`mt-1 text-[.6rem] font-semibold uppercase leading-none tracking-[.34em] ${onDark ? 'text-on-forest-2' : 'text-navy dark:text-on-forest-2'}`}>
         Corporation
       </span>
     </span>
@@ -40,7 +40,10 @@ export function Wordmark({ onDark = false }) {
 export function HeaderLogo() {
   return (
     <Link to="/" className="logo-anim flex flex-none items-center gap-3 no-underline" aria-label="7MD Corporation, home">
-      <Mark className="h-11 sm:h-[52px]" />
+      {/* in dark mode the mark sits on a light tile, as in the footer */}
+      <span className="inline-flex dark:rounded-sm dark:bg-tile dark:px-1.5 dark:py-1">
+        <Mark className="h-11 sm:h-[52px]" />
+      </span>
       <Wordmark />
     </Link>
   );

@@ -3,8 +3,8 @@ import Icon from './Icon.jsx';
 
 const BTN = {
   base: 'group/btn inline-flex items-center gap-2.5 rounded-sm border-[1.5px] px-[22px] py-3.5 font-sans text-base font-bold no-underline transition-[background-color,color,border-color] duration-200 disabled:cursor-not-allowed',
-  primary: 'border-transparent bg-forest text-on-forest hover:bg-green',
-  line: 'border-forest bg-transparent text-forest hover:bg-forest hover:text-on-forest',
+  primary: 'border-transparent bg-forest text-on-forest hover:bg-green dark:bg-green dark:hover:bg-[#4d7e60]',
+  line: 'border-forest-ink bg-transparent text-forest-ink hover:bg-forest hover:text-on-forest dark:hover:bg-green',
   ochre: 'border-transparent bg-ochre text-ink hover:bg-ochre-hover',
   small: 'px-4 py-2.5 text-[.92rem]',
 };
@@ -64,7 +64,7 @@ const LEDGER_CELL = {
 export function Ledger({ items }) {
   const cols = items.length === 3 ? 'sm:grid-cols-3' : 'sm:grid-cols-2 md:grid-cols-4';
   return (
-    <dl data-reveal="rv" className={`grid grid-cols-1 border-t-[1.5px] border-b border-t-forest border-b-line ${cols}`}>
+    <dl data-reveal="rv" className={`grid grid-cols-1 border-t-[1.5px] border-b border-t-forest-ink border-b-line ${cols}`}>
       {items.map(([dt, dd], i) => (
         <div key={dt} className={`border-line pt-[22px] pb-6 pr-6 ${LEDGER_CELL[items.length][i]}`}>
           <dt className="text-[.85rem] font-semibold text-muted">{dt}</dt>
@@ -75,12 +75,12 @@ export function Ledger({ items }) {
   );
 }
 
-const ICON_TINTS = ['text-green', 'text-ochre-ink', 'text-madder'];
+const ICON_TINTS = ['text-green-ink', 'text-ochre-ink', 'text-madder-ink'];
 
 /** Ruled list with icons (used instead of card grids). `items` = [[icon, title, text], …]. */
 export function Ruled({ items }) {
   return (
-    <ul data-reveal="rv-list" className="grid grid-cols-1 gap-x-[clamp(32px,5vw,72px)] border-t-[1.5px] border-forest md:grid-cols-2">
+    <ul data-reveal="rv-list" className="grid grid-cols-1 gap-x-[clamp(32px,5vw,72px)] border-t-[1.5px] border-forest-ink md:grid-cols-2">
       {items.map(([icon, title, text], i) => (
         <li key={title} className="grid grid-cols-[44px_minmax(0,1fr)] gap-x-[18px] gap-y-1 border-b border-line py-[22px]">
           <Icon name={icon} className={`row-span-2 mt-0.5 size-7 ${ICON_TINTS[i % 3]}`} />
@@ -100,7 +100,7 @@ export function VisionMission() {
   return (
     <div data-reveal="rv" className="grid grid-cols-1 gap-loose md:grid-cols-2">
       {items.map(([h, p]) => (
-        <div key={h} className="border-t-[1.5px] border-forest pt-5">
+        <div key={h} className="border-t-[1.5px] border-forest-ink pt-5">
           <h3 className="mb-3 text-[1.4rem]">{h}</h3>
           <p className="max-w-[48ch] text-muted">{p}</p>
         </div>

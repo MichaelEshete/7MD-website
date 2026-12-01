@@ -1,5 +1,7 @@
 // 24×24 stroke icons (inner SVG markup). Static constants, never user input.
 export const ICONS = {
+ "sun": "<circle cx=\"12\" cy=\"12\" r=\"4\"/><path d=\"M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4\"/>",
+ "moon": "<path d=\"M20 14.5A8 8 0 0 1 9.5 4 8 8 0 1 0 20 14.5z\"/>",
  "access": "<circle cx=\"12\" cy=\"5\" r=\"2\"/><path d=\"M5 9h14M12 9v6M12 15l-3 6M12 15l3 6\"/>",
  "arrow": "<path d=\"M5 12h14M13 6l6 6-6 6\"/>",
  "ball": "<circle cx=\"12\" cy=\"12\" r=\"9\"/><polygon points=\"12,8 15.5,10.6 14.2,14.8 9.8,14.8 8.5,10.6\"/>",

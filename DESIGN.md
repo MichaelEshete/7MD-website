@@ -455,3 +455,7 @@ The required plan disclaimer: an ochre-ink info icon beside muted Label-sized te
 - **Don't** use uppercase tracked labels or eyebrow text above headings.
 - **Don't** apply the woven treatment to a sector or phase that is not funded or starting first.
 - **Don't** recolour or rasterise the skyline mark (beyond the light footer wordmark), set the wordmark as an image, or bring back the retired woven "7" mark or `assets/logo.png`.
+
+## Dark theme (added 2026-12-01)
+
+"Night cloth": the same tibeb world on a dark ground. Set by `data-theme="dark"` on `<html>` (system setting by default, header toggle remembers the visitor's choice; `client/public/assets/theme.js` applies it before paint). Page tokens flip: cotton `#121a15`, cotton-2 `#1c2620`, paper `#172019`, ink `#e6ebe4`, muted `#a3b0a7`, line `#2f3c34`, forest-deep `#0c120f`. Thread colours used as text or rules have `-ink` tokens that lift in dark: forest-ink `#c5d3c9`, green-ink `#8fc29f`, madder-ink `#e8998b`, ochre-ink `#dcb468`. Woven bands, cloth cells, coloured panels and illustrations keep their light-mode colours. The logo mark sits on a light tile (`tile`) in dark mode.

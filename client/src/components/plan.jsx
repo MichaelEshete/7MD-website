@@ -122,7 +122,7 @@ export function Loom() {
             className={`group relative flex min-h-[92px] flex-col justify-center gap-0.5 overflow-hidden px-[18px] py-[22px] no-underline sm:min-h-[108px] sm:px-[22px] sm:py-[26px] ${
               p.woven
                 ? `tibeb-edges pass-woven text-on-forest ${i === 1 ? 'bg-green' : 'bg-forest'}`
-                : 'border-[1.5px] border-dashed border-forest/45 text-ink hover:border-forest hover:bg-paper/50'
+                : 'border-[1.5px] border-dashed border-forest-ink/45 text-ink hover:border-forest-ink hover:bg-paper/50'
             }`}
           >
             <span className={p.woven ? '' : '-ml-2 self-start bg-cotton-2 px-2 py-0.5'}>
@@ -136,7 +136,7 @@ export function Loom() {
       <div className="loom-beam" aria-hidden="true" />
       <p className="mt-3.5 flex flex-col gap-1.5 px-1 text-[.85rem] text-muted sm:flex-row sm:gap-5">
         <span><i className="bg-tibeb mr-2 inline-block h-3 w-[22px] align-[-1px]" />Woven: funded by the initial plan</span>
-        <span><i className="bg-warp-dense mr-2 inline-block h-3 w-[22px] border-[1.5px] border-dashed border-forest/50 align-[-1px]" />Warp: later phases</span>
+        <span><i className="bg-warp-dense mr-2 inline-block h-3 w-[22px] border-[1.5px] border-dashed border-forest-ink/50 align-[-1px]" />Warp: later phases</span>
       </p>
     </div>
   );
@@ -165,20 +165,20 @@ export function Threads() {
 
   return (
     <>
-      <div role="group" aria-label="Show sectors" className="mb-5 flex w-full overflow-hidden rounded-sm border-[1.5px] border-forest sm:inline-flex sm:w-auto">
+      <div role="group" aria-label="Show sectors" className="mb-5 flex w-full overflow-hidden rounded-sm border-[1.5px] border-forest-ink sm:inline-flex sm:w-auto">
         {FILTERS.map(([key, label], i) => (
           <button
             key={key}
             type="button"
             aria-pressed={filter === key}
             onClick={() => setFilter(key)}
-            className={`min-h-11 flex-1 px-1.5 py-2.5 text-[.92rem] font-semibold sm:flex-none sm:px-4 ${i ? 'border-l-[1.5px] border-forest' : ''} ${filter === key ? 'bg-forest text-on-forest' : 'text-forest'}`}
+            className={`min-h-11 flex-1 px-1.5 py-2.5 text-[.92rem] font-semibold sm:flex-none sm:px-4 ${i ? 'border-l-[1.5px] border-forest-ink' : ''} ${filter === key ? 'bg-forest text-on-forest' : 'text-forest-ink'}`}
           >
             {label}
           </button>
         ))}
       </div>
-      <ol ref={list} data-f={filter} className={`threads grid grid-cols-1 border-t-[1.5px] border-forest sm:grid-cols-4 lg:grid-cols-7 ${woven ? 'in' : ''}`}>
+      <ol ref={list} data-f={filter} className={`threads grid grid-cols-1 border-t-[1.5px] border-forest-ink sm:grid-cols-4 lg:grid-cols-7 ${woven ? 'in' : ''}`}>
         {SECTORS.map((s) => {
           const picked = (filter === 'on' && s.first) || (filter === 'later' && !s.first);
           const dimmed = filter !== 'all' && !picked;
@@ -193,7 +193,7 @@ export function Threads() {
                 className={`group grid h-full grid-cols-[56px_minmax(0,1fr)] gap-x-4 gap-y-1 py-[18px] no-underline sm:flex sm:flex-col sm:gap-2.5 sm:px-4 sm:pt-0 sm:pb-6 ${s.to ? 'hover:bg-paper' : ''}`}
               >
                 <span aria-hidden="true" className="thread-strip relative row-span-4 min-h-full w-14 sm:min-h-0 sm:-mx-4 sm:mb-2 sm:h-[150px] sm:w-auto" />
-                <span className={`font-display text-[1.4rem] leading-none font-extrabold sm:text-[2rem] ${dimmed ? 'text-muted' : s.first ? 'text-madder' : 'text-green'}`}>{s.n}</span>
+                <span className={`font-display text-[1.4rem] leading-none font-extrabold sm:text-[2rem] ${dimmed ? 'text-muted' : s.first ? 'text-madder-ink' : 'text-green-ink'}`}>{s.n}</span>
                 <h3 className={`text-[1.05rem] ${dimmed ? 'text-muted' : ''} ${s.to ? 'group-hover:underline' : ''}`}>{s.name}</h3>
                 <p className="text-[.92rem] leading-normal text-muted">{s.text}</p>
                 <span className={`mt-auto text-[.8rem] font-bold ${s.first ? 'text-ochre-ink' : 'text-muted'}`}>{s.first ? 'Starting first' : 'Later phase'}</span>
@@ -239,7 +239,7 @@ export function Allocation({ id, compact = false, intro = false, selected, onSel
               aria-controls={out}
               aria-label={`${a.name}: ${a.pct}%, ${a.amount}`}
               onClick={() => pick(i)}
-              className={`cloth-cell relative flex min-w-0 flex-col justify-end text-left text-[.8rem] font-semibold focus-visible:-outline-offset-3 focus-visible:outline-paper sm:text-[.92rem] ${a.bg} ${a.fg} ${a.pct < 10 ? 'p-0' : 'px-2 py-2.5 sm:px-4 sm:py-3.5'} ${sel === i ? 'shadow-[inset_0_0_0_3px_var(--color-paper)]' : ''}`}
+              className={`cloth-cell relative flex min-w-0 flex-col justify-end text-left text-[.8rem] font-semibold focus-visible:-outline-offset-3 focus-visible:outline-on-forest sm:text-[.92rem] ${a.bg} ${a.fg} ${a.pct < 10 ? 'p-0' : 'px-2 py-2.5 sm:px-4 sm:py-3.5'} ${sel === i ? 'shadow-[inset_0_0_0_3px_var(--color-on-forest)]' : ''}`}
             >
               {a.pct >= 10 && (
                 <>
@@ -273,7 +273,7 @@ export function Allocation({ id, compact = false, intro = false, selected, onSel
         {cur ? (
           <>
             <b className="font-display text-[1.2rem]">{cur.name}</b>
-            <span className="font-bold text-green">{cur.pct}% · {cur.amount}</span>
+            <span className="font-bold text-green-ink">{cur.pct}% · {cur.amount}</span>
             <span className={`text-muted ${compact ? 'sm:col-span-full' : ''}`}>{cur.text}</span>
           </>
         ) : (
@@ -290,7 +290,7 @@ export function Allocation({ id, compact = false, intro = false, selected, onSel
 export function Phases({ items, className = '' }) {
   const four = items.length === 4;
   return (
-    <ol data-reveal="rv-w" className={`grid grid-cols-1 border-t-[1.5px] border-forest ${four ? 'sm:grid-cols-2 lg:grid-cols-4' : 'sm:grid-cols-3'} ${className}`}>
+    <ol data-reveal="rv-w" className={`grid grid-cols-1 border-t-[1.5px] border-forest-ink ${four ? 'sm:grid-cols-2 lg:grid-cols-4' : 'sm:grid-cols-3'} ${className}`}>
       {items.map((p, i) => (
         <li
           key={p.title}
@@ -333,7 +333,7 @@ export function ZoomImage({ src, alt, caption, className = '', width, height }) 
     <>
       <button type="button" aria-label={`View larger: ${alt}`} onClick={() => dialog.current.showModal()} className="relative block w-full cursor-zoom-in">
         {img}
-        <span aria-hidden="true" className="absolute right-3 bottom-3 grid size-10 place-items-center rounded-full bg-paper/90 text-forest shadow-[0_2px_8px_rgba(20,32,25,.25)]">
+        <span aria-hidden="true" className="absolute right-3 bottom-3 grid size-10 place-items-center rounded-full bg-paper/90 text-forest-ink shadow-[0_2px_8px_rgba(20,32,25,.25)]">
           <Icon name="expand" className="size-5" />
         </span>
       </button>

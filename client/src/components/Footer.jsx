@@ -14,7 +14,7 @@ export default function Footer() {
       <div className="wrap grid grid-cols-2 gap-x-12 gap-y-8 pt-14 pb-10 md:grid-cols-[minmax(0,1.3fr)_repeat(2,minmax(0,1fr))]">
         <div className="col-span-2 md:col-span-1">
           <span className="inline-flex items-center gap-3">
-            <span className="inline-flex rounded-sm bg-paper px-[7px] py-1.5"><Mark className="h-10" /></span>
+            <span className="inline-flex rounded-sm bg-tile px-[7px] py-1.5"><Mark className="h-10" /></span>
             <Wordmark onDark />
           </span>
           <p className="mt-2 max-w-[40ch]">A proposed diversified holding company for the United States and Ethiopia.</p>

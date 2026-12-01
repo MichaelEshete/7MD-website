@@ -24,7 +24,7 @@ export default function Capital() {
               All allocations will be managed through approved budgets, financial controls and appropriate management oversight.
             </caption>
             <thead>
-              <tr className="[&>th]:border-b-[1.5px] [&>th]:border-forest [&>th]:text-[.85rem] [&>th]:font-bold [&>th]:text-muted">
+              <tr className="[&>th]:border-b-[1.5px] [&>th]:border-forest-ink [&>th]:text-[.85rem] [&>th]:font-bold [&>th]:text-muted">
                 <th scope="col">Investment area</th><th scope="col">Allocation</th><th scope="col">Amount (USD)</th>
               </tr>
             </thead>
@@ -38,7 +38,7 @@ export default function Capital() {
               ))}
             </tbody>
             <tfoot>
-              <tr className="font-display text-[1.2rem] font-bold [&>td]:border-t-[1.5px] [&>td]:border-b-0 [&>td]:border-forest">
+              <tr className="font-display text-[1.2rem] font-bold [&>td]:border-t-[1.5px] [&>td]:border-b-0 [&>td]:border-forest-ink">
                 <td>Total</td><td>100%</td><td>$1,000,000</td>
               </tr>
             </tfoot>

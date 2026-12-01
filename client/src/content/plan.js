@@ -49,7 +49,7 @@ export const ALLOCATION = [
   { key: 'agri', name: 'Agribusiness', pct: 40, amount: '$400,000', bg: 'bg-green', fg: 'text-on-forest', text: 'Crop farming, agricultural development and food production, with initial investment priority in Ethiopia.' },
   { key: 're', name: 'Real Estate', pct: 35, amount: '$350,000', bg: 'bg-ochre', fg: 'text-ink', text: 'Residential property development and investment, beginning with carefully evaluated projects.' },
   { key: 'wc', name: 'Working Capital', pct: 20, amount: '$200,000', bg: 'bg-madder', fg: 'text-on-forest', text: 'Funds for day-to-day operations, managed through approved budgets and financial controls.' },
-  { key: 'rd', name: 'Research & Development', pct: 5, amount: '$50,000', bg: 'bg-forest', fg: 'text-on-forest', text: 'Set aside for research and development, under appropriate management oversight.' },
+  { key: 'rd', name: 'Research & Development', pct: 5, amount: '$50,000', bg: 'bg-forest dark:ring-1 dark:ring-inset dark:ring-white/25', fg: 'text-on-forest', text: 'Set aside for research and development, under appropriate management oversight.' },
 ];
 
 export const PHASES = [

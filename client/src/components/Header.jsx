@@ -2,6 +2,7 @@ import { useEffect, useRef, useState } from 'react';
 import { NavLink, useLocation } from 'react-router';
 import { HeaderLogo } from './Logo.jsx';
 import Icon from './Icon.jsx';
+import ThemeToggle from './ThemeToggle.jsx';
 import { btnClass } from './ui.jsx';
 import { MAIN_NAV, PAGES } from '../content/plan.js';
 
@@ -52,7 +53,8 @@ export default function Header() {
         <HeaderLogo />
         <nav className="ml-auto hidden items-center gap-1 md:flex" aria-label="Main">
           {MAIN_NAV.map((l) => <NavLink key={l.to} to={l.to} end className={navLink}>{l.label}</NavLink>)}
-          <a className={`${btnClass('primary', true)} ml-2.5`} href="#contact">Start a conversation</a>
+          <ThemeToggle className="ml-1" />
+          <a className={`${btnClass('primary', true)} ml-1.5`} href="#contact">Start a conversation</a>
         </nav>
         <div className="ml-auto flex items-center gap-2 md:hidden">
           <a className={`${btnClass('primary', true)} px-3.5 py-[9px]`} href="#contact">Contact</a>
@@ -62,7 +64,7 @@ export default function Header() {
             aria-expanded={open}
             aria-controls="drawer"
             onClick={() => setOpen((o) => !o)}
-            className="inline-flex items-center gap-2 rounded-sm border-[1.5px] border-forest px-3.5 py-[9px] text-[.92rem] font-bold text-forest"
+            className="inline-flex items-center gap-2 rounded-sm border-[1.5px] border-forest-ink px-3.5 py-[9px] text-[.92rem] font-bold text-forest-ink"
           >
             <Icon name="menu" className="size-[18px]" />Menu
           </button>
@@ -72,11 +74,12 @@ export default function Header() {
         <ul className="wrap grid pt-2 pb-5">
           {PAGES.map((l) => (
             <li key={l.to}>
-              <NavLink to={l.to} end className={({ isActive }) => `block border-b border-line py-3 font-semibold no-underline ${isActive ? 'text-green' : ''}`}>
+              <NavLink to={l.to} end className={({ isActive }) => `block border-b border-line py-3 font-semibold no-underline ${isActive ? 'text-green-ink' : ''}`}>
                 {l.label}
               </NavLink>
             </li>
           ))}
+          <li><ThemeToggle withLabel /></li>
         </ul>
       </nav>
     </header>
