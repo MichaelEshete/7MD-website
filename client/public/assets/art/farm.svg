@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 300" preserveAspectRatio="xMidYMid slice" role="img" aria-label="Farm fields in the Ethiopian highlands with rows of crops, a tukul house and grain in the foreground">
+<rect width="600" height="300" fill="#dcc189"/><circle cx="110" cy="70" r="58" fill="#e6d3a1"/><circle cx="110" cy="70" r="38" fill="#b65a3c"/>
+<polygon points="0,150 110,90 220,140 340,70 470,135 600,95 600,300 0,300" fill="#5f8a68"/>
+<polygon points="0,165 600,150 600,300 0,300" fill="#3f6b50"/>
+<g><polygon points="300,158 0,300 0,230" fill="#c39a4b"/><polygon points="300,158 110,300 0,300" fill="#8fae86"/><polygon points="300,158 230,300 110,300" fill="#c39a4b"/><polygon points="300,158 370,300 230,300" fill="#8fae86"/><polygon points="300,158 490,300 370,300" fill="#c39a4b"/><polygon points="300,158 600,300 490,300" fill="#8fae86"/><polygon points="300,158 600,230 600,300" fill="#c39a4b"/></g>
+<g transform="translate(470 150) scale(0.7)"><rect x="-28" y="0" width="56" height="34" fill="#c4985e"/><rect x="-7" y="10" width="14" height="24" fill="#5a3516"/><polygon points="-42,2 0,-40 42,2" fill="#6e4a2c"/><path d="M-30 -8H30M-20 -19H20" stroke="#5a3516" stroke-width="2"/><circle cx="0" cy="-42" r="4" fill="#c39a4b"/></g><g transform="translate(560 160) scale(0.55)"><path d="M0 0V-48M0 -34L-22 -60M0 -38L26 -64" stroke="#3b2a17" stroke-width="6" stroke-linecap="round" fill="none"/><ellipse cx="2" cy="-68" rx="60" ry="15" fill="#9dbb90"/><ellipse cx="-14" cy="-78" rx="34" ry="10" fill="#b5cba6"/></g>
+<g stroke="#6e4a2c" stroke-width="4" stroke-linecap="round" fill="none"><path d="M60 300V225M90 300V210M120 300V232"/></g>
+<g fill="#c4985e"><ellipse cx="60" cy="212" rx="8" ry="20"/><ellipse cx="90" cy="197" rx="8" ry="20"/><ellipse cx="120" cy="219" rx="8" ry="20"/></g>
+</svg>

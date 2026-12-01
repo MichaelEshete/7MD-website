@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 200" preserveAspectRatio="xMidYMid slice" role="img" aria-label="A heart with a medical cross and a heartbeat line">
+<rect width="300" height="200" fill="#9a3f34"/>
+<polyline points="0,104 46,104 58,80 72,128 84,104 300,104" fill="none" stroke="#c39a4b" stroke-width="4" stroke-linejoin="round"/>
+<path d="M150 180C62 124 56 58 104 48c22-4 40 8 46 24 6-16 24-28 46-24 48 10 42 76-46 132z" fill="#fff"/>
+<path d="M138 78h24v22h22v24h-22v22h-24v-22h-22v-24h22z" fill="#3f6b50"/>
+<polyline points="216,104 228,80 242,128 254,104" fill="none" stroke="#c39a4b" stroke-width="4" stroke-linejoin="round"/>
+</svg>

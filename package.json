@@ -1,0 +1,32 @@
+{
+  "name": "7md-website",
+  "version": "2.0.0",
+  "private": true,
+  "description": "7MD Corporation website: React + Tailwind frontend (client/), Express + MongoDB API (server/)",
+  "main": "server/index.js",
+  "scripts": {
+    "postinstall": "npm --prefix client install",
+    "dev": "concurrently -k -n api,web -c green,yellow \"npm:dev:api\" \"npm:dev:web\"",
+    "dev:api": "node --watch server/index.js",
+    "dev:web": "npm --prefix client run dev",
+    "build": "npm --prefix client run build",
+    "start": "node server/index.js",
+    "test": "node --test server/test/",
+    "db:up": "docker compose up -d mongo"
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "dependencies": {
+    "@vercel/functions": "^3.12.0",
+    "compression": "^1.8.2",
+    "express": "^4.22.3",
+    "helmet": "^8.3.0",
+    "mongoose": "^8.24.11",
+    "nodemailer": "^10.6.2"
+  },
+  "devDependencies": {
+    "concurrently": "^9.2.5",
+    "mongodb-memory-server": "^10.4.3"
+  }
+}

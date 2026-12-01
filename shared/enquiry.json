@@ -1,0 +1,4 @@
+{
+  "interests": ["Investment", "Partnership", "Agribusiness", "Real estate", "Community programs", "Something else"],
+  "limits": { "name": 120, "org": 160, "email": 254, "message": 5000 }
+}

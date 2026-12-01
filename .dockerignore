@@ -1,0 +1,15 @@
+node_modules
+client/node_modules
+client/dist
+data
+legacy
+.env
+.env.*
+!.env.example
+.git
+.impeccable
+source-assets
+client/public/assets/logo.png
+*.md
+server/test
+tools

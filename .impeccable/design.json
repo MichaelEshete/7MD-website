@@ -1,0 +1,722 @@
+{
+  "schemaVersion": 2,
+  "generatedAt": "2026-11-30T08:31:36+00:00",
+  "title": "Design System: 7MD Corporation",
+  "extensions": {
+    "colorMeta": {
+      "forest": {
+        "role": "primary",
+        "displayName": "Loom Forest",
+        "canonical": "oklch(32.1% 0.036 160.7)",
+        "tonalRamp": [
+          "#050d09",
+          "#1b2921",
+          "#35473d",
+          "#51675b",
+          "#71897c",
+          "#96ab9f",
+          "#bdcec4",
+          "#e5f2eb"
+        ]
+      },
+      "forest-deep": {
+        "role": "primary",
+        "displayName": "Deep Forest",
+        "canonical": "oklch(27.7% 0.031 160.5)",
+        "tonalRamp": [
+          "#060d09",
+          "#1d2822",
+          "#37463e",
+          "#53675c",
+          "#74887d",
+          "#99aaa0",
+          "#bfcdc5",
+          "#e6f2eb"
+        ]
+      },
+      "green": {
+        "role": "secondary",
+        "displayName": "Sage Thread",
+        "canonical": "oklch(48.8% 0.066 156.1)",
+        "tonalRamp": [
+          "#010f06",
+          "#122b1c",
+          "#2a4a36",
+          "#436c53",
+          "#648e73",
+          "#8caf98",
+          "#b4d2be",
+          "#def5e6"
+        ]
+      },
+      "ochre": {
+        "role": "tertiary",
+        "displayName": "Ochre Weft",
+        "canonical": "oklch(70.9% 0.109 81.8)",
+        "tonalRamp": [
+          "#160700",
+          "#352000",
+          "#583c00",
+          "#7e5a02",
+          "#a07c33",
+          "#c0a066",
+          "#e0c596",
+          "#ffecc7"
+        ]
+      },
+      "ochre-hover": {
+        "role": "tertiary",
+        "displayName": "Ochre Weft (hover)",
+        "canonical": "oklch(76.6% 0.104 83.1)",
+        "tonalRamp": [
+          "#150800",
+          "#342100",
+          "#573d00",
+          "#7b5b0e",
+          "#9e7d38",
+          "#bea169",
+          "#dec698",
+          "#ffecc8"
+        ]
+      },
+      "ochre-ink": {
+        "role": "tertiary",
+        "displayName": "Ochre Ink",
+        "canonical": "oklch(51.1% 0.087 82.4)",
+        "tonalRamp": [
+          "#140900",
+          "#322200",
+          "#543e0f",
+          "#785c25",
+          "#9a7e47",
+          "#baa174",
+          "#dbc6a1",
+          "#fdeccf"
+        ]
+      },
+      "madder": {
+        "role": "tertiary",
+        "displayName": "Madder",
+        "canonical": "oklch(48.9% 0.124 29.3)",
+        "tonalRamp": [
+          "#1f0000",
+          "#44110c",
+          "#6c2a22",
+          "#984439",
+          "#bd6559",
+          "#db8e81",
+          "#f9b6ac",
+          "#ffe0d7"
+        ]
+      },
+      "wood": {
+        "role": "tertiary",
+        "displayName": "Loom Wood",
+        "canonical": "oklch(44.2% 0.066 59.7)",
+        "tonalRamp": [
+          "#150701",
+          "#34200f",
+          "#563b25",
+          "#7b593d",
+          "#9e7a5d",
+          "#be9e85",
+          "#dec3af",
+          "#ffead9"
+        ]
+      },
+      "wood-light": {
+        "role": "tertiary",
+        "displayName": "Loom Wood (light)",
+        "canonical": "oklch(48.7% 0.071 61.0)",
+        "tonalRamp": [
+          "#150700",
+          "#351f0c",
+          "#573b22",
+          "#7d5839",
+          "#a07959",
+          "#bf9e82",
+          "#e0c3ac",
+          "#ffead7"
+        ]
+      },
+      "wood-shade": {
+        "role": "tertiary",
+        "displayName": "Loom Wood (shade)",
+        "canonical": "oklch(38.2% 0.058 58.7)",
+        "tonalRamp": [
+          "#140802",
+          "#322012",
+          "#543c29",
+          "#795a42",
+          "#9b7b62",
+          "#bb9f89",
+          "#dcc4b2",
+          "#feeadc"
+        ]
+      },
+      "cotton": {
+        "role": "neutral",
+        "displayName": "Unbleached Cotton",
+        "canonical": "oklch(95.7% 0.011 95.2)",
+        "tonalRamp": [
+          "#0c0b09",
+          "#262521",
+          "#43423d",
+          "#63615b",
+          "#84827c",
+          "#a6a59f",
+          "#cac9c4",
+          "#efeeeb"
+        ]
+      },
+      "cotton-2": {
+        "role": "neutral",
+        "displayName": "Cotton Shade",
+        "canonical": "oklch(92.4% 0.018 96.1)",
+        "tonalRamp": [
+          "#0c0b07",
+          "#27251f",
+          "#44423a",
+          "#646157",
+          "#858278",
+          "#a7a59c",
+          "#cbc9c1",
+          "#f0efe8"
+        ]
+      },
+      "paper": {
+        "role": "neutral",
+        "displayName": "Paper",
+        "canonical": "oklch(98.5% 0.005 95.1)",
+        "tonalRamp": [
+          "#0b0b0a",
+          "#252523",
+          "#43423f",
+          "#62615e",
+          "#83827f",
+          "#a6a5a2",
+          "#cac9c7",
+          "#efeeec"
+        ]
+      },
+      "ink": {
+        "role": "neutral",
+        "displayName": "Ink",
+        "canonical": "oklch(27.2% 0.020 156.9)",
+        "tonalRamp": [
+          "#080c09",
+          "#202723",
+          "#3b453f",
+          "#59655d",
+          "#7a867e",
+          "#9ea8a1",
+          "#c3ccc6",
+          "#e9f1ec"
+        ]
+      },
+      "muted": {
+        "role": "neutral",
+        "displayName": "Muted Ink",
+        "canonical": "oklch(47.0% 0.018 157.8)",
+        "tonalRamp": [
+          "#080c0a",
+          "#212723",
+          "#3c443f",
+          "#5a645e",
+          "#7b857f",
+          "#9ea8a2",
+          "#c3cbc6",
+          "#eaf0ec"
+        ]
+      },
+      "line": {
+        "role": "neutral",
+        "displayName": "Rule",
+        "canonical": "oklch(85.3% 0.022 95.3)",
+        "tonalRamp": [
+          "#0c0b06",
+          "#27251d",
+          "#454238",
+          "#656154",
+          "#868275",
+          "#a8a599",
+          "#ccc9bf",
+          "#f0efe7"
+        ]
+      },
+      "on-forest": {
+        "role": "neutral",
+        "displayName": "On Forest",
+        "canonical": "oklch(95.4% 0.010 125.7)",
+        "tonalRamp": [
+          "#0b0c09",
+          "#242622",
+          "#41433e",
+          "#60625d",
+          "#81837e",
+          "#a4a6a1",
+          "#c8cac6",
+          "#eeefec"
+        ]
+      },
+      "on-forest-2": {
+        "role": "neutral",
+        "displayName": "On Forest Soft",
+        "canonical": "oklch(82.5% 0.022 152.1)",
+        "tonalRamp": [
+          "#080c09",
+          "#202722",
+          "#3c453e",
+          "#59655c",
+          "#7a867d",
+          "#9ea8a0",
+          "#c3ccc5",
+          "#eaf1eb"
+        ]
+      },
+      "error-line": {
+        "role": "neutral",
+        "displayName": "Pale Madder (line)",
+        "canonical": "oklch(78.6% 0.078 29.9)",
+        "tonalRamp": [
+          "#180503",
+          "#3a1b16",
+          "#5e352e",
+          "#855149",
+          "#a97269",
+          "#c8978f",
+          "#e8beb6",
+          "#ffe6e0"
+        ]
+      },
+      "error-text": {
+        "role": "neutral",
+        "displayName": "Pale Madder (text)",
+        "canonical": "oklch(85.2% 0.058 30.3)",
+        "tonalRamp": [
+          "#150705",
+          "#351e1a",
+          "#583933",
+          "#7d564f",
+          "#a0776f",
+          "#c09b94",
+          "#e0c1bb",
+          "#ffe8e3"
+        ]
+      },
+      "scrim": {
+        "role": "neutral",
+        "displayName": "Loom Night",
+        "canonical": "oklch(23.0% 0.022 158.5 / 0.88)",
+        "tonalRamp": [
+          "#080d09",
+          "#202723",
+          "#3b453f",
+          "#58655d",
+          "#79867e",
+          "#9da8a1",
+          "#c2ccc6",
+          "#e9f1ec"
+        ]
+      }
+    },
+    "typographyMeta": {
+      "display": {
+        "displayName": "Display",
+        "purpose": "Home H1; 13ch max."
+      },
+      "display-page": {
+        "displayName": "Display Page",
+        "purpose": "H1 on section-page heads beside an illustration."
+      },
+      "headline": {
+        "displayName": "Headline",
+        "purpose": "Section H2s in two-column section heads."
+      },
+      "share-figure": {
+        "displayName": "Share Figure",
+        "purpose": "Priority-sector percentage, green."
+      },
+      "cloth-figure": {
+        "displayName": "Cloth Figure",
+        "purpose": "Percentages inside allocation-cloth stripes."
+      },
+      "numeral": {
+        "displayName": "Numeral",
+        "purpose": "Thread numerals; 1.4rem under 640px."
+      },
+      "statement": {
+        "displayName": "Statement",
+        "purpose": "Pull statements on forest."
+      },
+      "figure": {
+        "displayName": "Figure",
+        "purpose": "Ledger values."
+      },
+      "pass-title": {
+        "displayName": "Pass Title",
+        "purpose": "Titles on loom passes."
+      },
+      "title-xl": {
+        "displayName": "Title XL",
+        "purpose": "Health feature and priority-sector H3s."
+      },
+      "title-lg": {
+        "displayName": "Title LG",
+        "purpose": "Explore-row and vision/mission H3s."
+      },
+      "title": {
+        "displayName": "Title",
+        "purpose": "Default H3 in ruled lists and elsewhere."
+      },
+      "title-sm": {
+        "displayName": "Title SM",
+        "purpose": "Thread-column H3s and the logo wordmark."
+      },
+      "lead": {
+        "displayName": "Lead",
+        "purpose": "Muted paragraph under each H1."
+      },
+      "body": {
+        "displayName": "Body",
+        "purpose": "Reading text with tabular numerals; 1rem under 640px, 1.125rem at 1600px+."
+      },
+      "button": {
+        "displayName": "Button",
+        "purpose": "Button and form-field text."
+      },
+      "body-sm": {
+        "displayName": "Body Small",
+        "purpose": "Supporting text in ruled lists and phase columns."
+      },
+      "ui": {
+        "displayName": "UI",
+        "purpose": "Controls and wayfinding: header button, filter, cloth stripes, legend and readout, crumbs, captions, footer."
+      },
+      "label": {
+        "displayName": "Label",
+        "purpose": "Sentence-case labels: table heads, phase numbers, loom key, footer headings, field errors."
+      },
+      "micro": {
+        "displayName": "Micro",
+        "purpose": "Outlined status labels."
+      }
+    },
+    "shadows": [
+      {
+        "name": "loom-beam",
+        "value": "0 4px 10px rgba(34,57,45,.25)",
+        "purpose": "Only on the wooden loom beams; not a UI elevation."
+      },
+      {
+        "name": "header-scrolled",
+        "value": "0 6px 18px rgba(34,57,45,.1)",
+        "purpose": "Sticky header once the page has scrolled 8px; fades in over .3s."
+      },
+      {
+        "name": "floating-control",
+        "value": "0 6px 16px rgba(34,57,45,.3)",
+        "purpose": "Fixed back-to-top button."
+      },
+      {
+        "name": "nav-current",
+        "value": "inset 0 -3px 0 #c39a4b",
+        "purpose": "Current-page underline in the header nav."
+      },
+      {
+        "name": "overlay-control",
+        "value": "0 2px 8px rgba(20,32,25,.35)",
+        "purpose": "Lightbox close button resting on an image inside the dialog."
+      },
+      {
+        "name": "overlay-control-soft",
+        "value": "0 2px 8px rgba(20,32,25,.25)",
+        "purpose": "Zoom disc on zoomable images."
+      },
+      {
+        "name": "cloth-selected-ring",
+        "value": "inset 0 0 0 3px #fbfaf6",
+        "purpose": "Selected allocation stripe; a state ring in the plane of the cloth, not elevation."
+      },
+      {
+        "name": "mark-ring",
+        "value": "0 0 0 1px rgba(195,154,75,.35)",
+        "purpose": "Footer brand mark only; separates the forest tile from the deep-forest footer. An edge, not elevation."
+      }
+    ],
+    "motion": [
+      {
+        "name": "ease-weave",
+        "value": "cubic-bezier(.16,1,.3,1)",
+        "purpose": "House ease (--ease) for every reveal, lift, view transition and hover nudge."
+      },
+      {
+        "name": "weave-pass",
+        "value": "clip-path inset(0 100% 0 0) to inset(0) over 1.1s, delays .25s/.9s",
+        "purpose": "Loom passes weave left-to-right with the shuttle on load."
+      },
+      {
+        "name": "weave-thread",
+        "value": "clip-path inset(0 0 100% 0) to inset(0) over 1.2s, second thread +.35s",
+        "purpose": "First-priority threads weave downward on scroll into view."
+      },
+      {
+        "name": "cloth-select",
+        "value": "unselected stripes' bare-warp overlay opacity 0 to 1 over .3s ease-weave; selected stripe gets the inset paper ring, no lift",
+        "purpose": "Choosing an allocation share; pressing again clears it."
+      },
+      {
+        "name": "filter-unweave",
+        "value": "excluded woven strip opacity 1 to 0 over .4s ease-weave; excluded bare warp to .45; matching threads tinted rgba(195,154,75,.13)",
+        "purpose": "Sector filter unweaves excluded threads; text opacity never changes."
+      },
+      {
+        "name": "row-highlight",
+        "value": "background rgba(195,154,75,.16) over .25s",
+        "purpose": "Allocation table row matching the selected share."
+      },
+      {
+        "name": "totop-rise",
+        "value": "opacity 0 to 1, translateY(12px) to 0 over .3s",
+        "purpose": "Back-to-top appears past 1.2 viewports."
+      },
+      {
+        "name": "hover-nudge",
+        "value": "translateX(3-4px) over .25s",
+        "purpose": "Arrow icons on buttons and links; off on touch."
+      },
+      {
+        "name": "motion-gate",
+        "value": ".motion on <html>, set by an inline <head> script when reduced motion is not requested and navigator.webdriver is false",
+        "purpose": "Every page-level reveal below is scoped to .motion."
+      },
+      {
+        "name": "mark-weave",
+        "value": "tibeb band clip-path inset(0 100% 0 0) to inset(0) over .9s, .2s delay; the 7 from opacity 0, translateY(-3px) over .6s",
+        "purpose": "Header brand mark on load."
+      },
+      {
+        "name": "page-cloth-weave",
+        "value": "clip-path weave over 1.1s, .25s delay",
+        "purpose": "Capital page-head cloth on load."
+      },
+      {
+        "name": "reveal-rise",
+        "value": "opacity 0 to 1 over .7s, translateY(18px) to 0 over .8s",
+        "purpose": ".rv: below-the-fold section heads, ledgers, sectors, explore rows, features, screenshots, route, contact text, threads."
+      },
+      {
+        "name": "reveal-band",
+        "value": "clip-path inset(0 100% 0 0) to inset(0) over 1.1s",
+        "purpose": ".rv-band: below-the-fold tibeb bands in main and the footer draw left to right."
+      },
+      {
+        "name": "reveal-weave",
+        "value": "cloth 1.2s (+.15s) with frame bands .9s (lower +.3s); phase strips .9s at .18s steps; statement bands 1s from opposite ends (+.15s) while the quote rises 12px (+.25s)",
+        "purpose": ".rv-w: allocation cloth, phases and statements."
+      },
+      {
+        "name": "reveal-list",
+        "value": "items opacity 0 to 1 over .6s, translateY(14px) to 0 over .7s, 60ms stagger capped at .3s",
+        "purpose": ".rv-list: ruled lists."
+      },
+      {
+        "name": "reveal-trigger",
+        "value": "tagged only if top >= 92% of viewport height on load; IntersectionObserver threshold .12, rootMargin bottom -6%; once",
+        "purpose": "Nothing visible on arrival is ever hidden."
+      },
+      {
+        "name": "page-transition",
+        "value": "@view-transition navigation:auto; header view-transition-name site-top; old root fades out .18s ease-in; new root fades in rising 10px over .5s ease-weave",
+        "purpose": "Cross-page navigation with the header holding still."
+      },
+      {
+        "name": "print-reveal",
+        "value": "all .rv, .rv-list children, .rv-band, cloth and strips forced visible; beforeprint marks pending reveals .in",
+        "purpose": "Print never loses unrevealed content."
+      },
+      {
+        "name": "reduced-motion",
+        "value": "all transitions and animations off; .motion never set; finished woven state shown",
+        "purpose": "prefers-reduced-motion: reduce, and pages under automation (navigator.webdriver)."
+      }
+    ],
+    "breakpoints": [
+      {
+        "name": "xwide",
+        "value": "1600px"
+      },
+      {
+        "name": "wide",
+        "value": "1080px"
+      },
+      {
+        "name": "tablet",
+        "value": "900px"
+      },
+      {
+        "name": "phone",
+        "value": "640px"
+      },
+      {
+        "name": "narrow",
+        "value": "480px"
+      },
+      {
+        "name": "touch",
+        "value": "(hover: none)"
+      }
+    ]
+  },
+  "components": [
+    {
+      "name": "Brand Mark",
+      "kind": "custom",
+      "refersTo": "brand-mark",
+      "description": "Woven 7 mark and HTML wordmark; the band weaves in and the 7 settles on load. Under 480px only 7MD shows.",
+      "html": "<a class=\"ds-logo\" href=\"#\" aria-label=\"7MD Corporation, home\"><svg class=\"ds-mark\" viewBox=\"0 0 48 48\" aria-hidden=\"true\"><rect width=\"48\" height=\"48\" rx=\"3\" fill=\"#22392d\"/><path class=\"ds-7\" d=\"M11 11h26v7L24 37h-8.5l12.6-19H11z\" fill=\"#c39a4b\"/><g class=\"ds-mb\"><path d=\"M4 40.5h40M4 46h40\" stroke=\"#c39a4b\" stroke-width=\"1\"/><g fill=\"#c39a4b\"><path d=\"M9 43.2l2.6-2.4 2.6 2.4-2.6 2.4zM21.4 43.2l2.6-2.4 2.6 2.4-2.6 2.4zM33.8 43.2l2.6-2.4 2.6 2.4-2.6 2.4z\"/></g><g fill=\"#9a3f34\"><path d=\"M10.6 43.2l1-1 1 1-1 1zM23 43.2l1-1 1 1-1 1zM35.4 43.2l1-1 1 1-1 1z\"/></g><path d=\"M15.5 43.2h4M28 43.2h4\" stroke=\"#3f6b50\" stroke-width=\"1.6\"/></g></svg><span class=\"ds-wm\"><b>7MD</b> Corporation<small>United States and Ethiopia</small></span></a>",
+      "css": ".ds-logo{display:inline-flex;align-items:center;gap:12px;text-decoration:none;color:#1f2a23}.ds-mark{width:44px;height:44px;flex:none}.ds-wm{font:700 1.05rem/1.1 'Bricolage Grotesque','Trebuchet MS',sans-serif;letter-spacing:-.01em}.ds-wm b{font-weight:800}.ds-wm small{display:block;font:500 .8rem 'Public Sans',system-ui,sans-serif;color:#535e57;letter-spacing:0}.ds-logo:focus-visible{outline:3px solid #c39a4b;outline-offset:3px}@media (prefers-reduced-motion:no-preference){.ds-mb{clip-path:inset(0 100% 0 0);animation:ds-weave .9s cubic-bezier(.16,1,.3,1) .2s forwards}.ds-7{animation:ds-seven .6s cubic-bezier(.16,1,.3,1) both}}@keyframes ds-weave{to{clip-path:inset(0)}}@keyframes ds-seven{from{opacity:0;transform:translateY(-3px)}}"
+    },
+    {
+      "name": "Primary Button",
+      "kind": "button",
+      "refersTo": "button-primary",
+      "description": "Main action on cotton grounds; forest fill, sage hover, sliding arrow.",
+      "html": "<a class=\"ds-btn ds-btn-primary\" href=\"#\">See the capital plan <svg class=\"ds-ic\" viewBox=\"0 0 24 24\" aria-hidden=\"true\"><path d=\"M5 12h14M13 6l6 6-6 6\"/></svg></a>",
+      "css": ".ds-btn{display:inline-flex;align-items:center;gap:10px;padding:14px 22px;font:700 1rem/1.2 'Public Sans',system-ui,sans-serif;text-decoration:none;border-radius:3px;border:1.5px solid transparent;cursor:pointer;transition:background .2s,color .2s,border-color .2s}.ds-ic{width:18px;height:18px;fill:none;stroke:currentColor;stroke-width:1.7;stroke-linecap:round;stroke-linejoin:round;transition:transform .25s cubic-bezier(.16,1,.3,1)}.ds-btn:hover .ds-ic{transform:translateX(3px)}.ds-btn:focus-visible{outline:3px solid #c39a4b;outline-offset:3px}.ds-btn-primary{background:#22392d;color:#eef1ea}.ds-btn-primary:hover{background:#3f6b50}"
+    },
+    {
+      "name": "Line Button",
+      "kind": "button",
+      "refersTo": "button-line",
+      "description": "Secondary action beside a primary; forest outline that fills on hover.",
+      "html": "<a class=\"ds-btn-line\" href=\"#\">The four phases</a>",
+      "css": ".ds-btn-line{display:inline-flex;align-items:center;padding:14px 22px;font:700 1rem/1.2 'Public Sans',system-ui,sans-serif;text-decoration:none;border-radius:3px;border:1.5px solid #22392d;color:#22392d;background:transparent;transition:background .2s,color .2s}.ds-btn-line:hover{background:#22392d;color:#eef1ea}.ds-btn-line:focus-visible{outline:3px solid #c39a4b;outline-offset:3px}"
+    },
+    {
+      "name": "Text Field",
+      "kind": "input",
+      "refersTo": "input",
+      "description": "Paper field on the forest contact block with ochre focus.",
+      "html": "<div class=\"ds-on-forest2\"><label class=\"ds-field\">Email<input type=\"email\" placeholder=\"you@company.com\"></label></div>",
+      "css": ".ds-on-forest2{background:#22392d;padding:24px}.ds-field{display:flex;flex-direction:column;gap:6px;font:600 .92rem 'Public Sans',system-ui,sans-serif;color:#eef1ea}.ds-field input{font:400 1rem 'Public Sans',system-ui,sans-serif;color:#1f2a23;background:#fbfaf6;border:1.5px solid transparent;border-radius:3px;padding:12px 14px}.ds-field input:focus{outline:3px solid #c39a4b;outline-offset:1px}.ds-field input::placeholder{color:#535e57}"
+    },
+    {
+      "name": "Header Navigation",
+      "kind": "nav",
+      "refersTo": "nav-link",
+      "description": "Sticky paper header with a tibeb selvedge; current page carries an ochre underline.",
+      "html": "<header class=\"ds-top\"><span class=\"ds-band ds-thin\"></span><nav class=\"ds-nav\"><a href=\"#\" aria-current=\"page\">Overview</a><a href=\"#\">Sectors</a><a href=\"#\">Capital</a><a href=\"#\">Roadmap</a></nav></header>",
+      "css": ".ds-band{display:block;height:18px;background:#22392d linear-gradient(#c39a4b,#c39a4b) top/100% 1.5px no-repeat;position:relative}.ds-band::after{content:\"\";position:absolute;inset:3px 0;background:repeating-linear-gradient(90deg,transparent 0 8px,#c39a4b 8px 16px,transparent 16px 24px,#9a3f34 24px 30px,transparent 30px 48px)}.ds-thin{height:10px}.ds-top{background:rgba(251,250,246,.96);border-bottom:1px solid #d3cfbf}.ds-nav{display:flex;gap:4px;padding:14px 20px}.ds-nav a{padding:8px 12px;font:600 .92rem 'Public Sans',system-ui,sans-serif;color:#535e57;text-decoration:none;border-radius:3px}.ds-nav a:hover{color:#1f2a23;background:#e9e6d9}.ds-nav a[aria-current=page]{color:#1f2a23;box-shadow:inset 0 -3px 0 #c39a4b}.ds-nav a:focus-visible{outline:3px solid #c39a4b;outline-offset:3px}"
+    },
+    {
+      "name": "Sector Filter",
+      "kind": "chip",
+      "refersTo": "filter-segment",
+      "description": "Segmented toggle; matching threads take a faint ochre tint, excluded threads unweave and their heading and numeral go muted, text stays at full opacity.",
+      "html": "<div class=\"ds-filter\" role=\"group\" aria-label=\"Show sectors\"><button type=\"button\" aria-pressed=\"false\">All seven</button><button type=\"button\" aria-pressed=\"true\">Starting first</button><button type=\"button\" aria-pressed=\"false\">Later phase</button></div><ul class=\"ds-threads\"><li class=\"ds-th ds-on ds-match\"><span class=\"ds-strip\"></span><b>6</b><h3>Agribusiness</h3></li><li class=\"ds-th ds-out\"><span class=\"ds-strip\"></span><b>1</b><h3>Healthcare</h3></li></ul>",
+      "css": ".ds-filter{display:inline-flex;border:1.5px solid #22392d;border-radius:3px;overflow:hidden;margin-bottom:20px}.ds-filter button{font:600 .92rem 'Public Sans',system-ui,sans-serif;padding:10px 16px;min-height:44px;background:transparent;border:0;color:#22392d;cursor:pointer}.ds-filter button+button{border-left:1.5px solid #22392d}.ds-filter button[aria-pressed=true]{background:#22392d;color:#eef1ea}.ds-filter button:focus-visible{outline:3px solid #c39a4b;outline-offset:-3px}.ds-threads{display:grid;grid-template-columns:1fr 1fr;list-style:none;margin:0;padding:0;border-top:1.5px solid #22392d;font-family:'Public Sans',system-ui,sans-serif}.ds-th{padding:0 16px 20px;border-right:1px solid #d3cfbf}.ds-strip{display:block;height:90px;margin:0 -16px 8px;background:repeating-linear-gradient(90deg,rgba(34,57,45,.28) 0 1px,transparent 1px 9px)}.ds-on .ds-strip{background:#22392d}.ds-th b{font:800 2rem/1 'Bricolage Grotesque',sans-serif;color:#3f6b50}.ds-on b{color:#9a3f34}.ds-th h3{margin:6px 0 0;font:700 1.05rem/1.2 'Bricolage Grotesque',sans-serif;color:#1f2a23}.ds-match{background:rgba(195,154,75,.13)}.ds-out .ds-strip{opacity:.45}.ds-out b,.ds-out h3{color:#535e57}"
+    },
+    {
+      "name": "Loom Passes",
+      "kind": "custom",
+      "refersTo": "band",
+      "description": "Woven (funded) pass versus bare warp (planned) pass; the core decided/planned encoding.",
+      "html": "<div class=\"ds-warp\"><a class=\"ds-pass ds-woven\" href=\"#\">Phase 1: Build the foundation</a><a class=\"ds-pass ds-bare\" href=\"#\"><span>Phase 3: Expand and build revenue</span></a></div>",
+      "css": ".ds-warp{padding:22px 18px;background:repeating-linear-gradient(90deg,rgba(34,57,45,.28) 0 1px,transparent 1px 10px),#e9e6d9;display:flex;flex-direction:column;gap:14px}.ds-pass{position:relative;display:block;padding:30px 22px;font:700 1.3rem/1.15 'Bricolage Grotesque','Trebuchet MS',sans-serif;letter-spacing:-.01em;text-decoration:none}.ds-woven{background:#22392d;color:#eef1ea;border-top:6px solid #c39a4b;border-bottom:6px solid #c39a4b}.ds-bare{color:#1f2a23;border:1.5px dashed rgba(34,57,45,.45)}.ds-bare span{background:#e9e6d9;padding:2px 8px;margin-left:-8px}.ds-bare:hover{border-color:#22392d}.ds-pass:focus-visible{outline:3px solid #c39a4b;outline-offset:3px}"
+    },
+    {
+      "name": "Allocation Cloth",
+      "kind": "custom",
+      "refersTo": "band",
+      "description": "Capital split as woven stripes between tibeb bands; press a share to keep it woven while the others fall back to bare warp, press again to clear.",
+      "html": "<div class=\"ds-frame\"><div class=\"ds-cloth ds-sel\"><button style=\"flex:40\" class=\"ds-agri\" aria-pressed=\"true\"><b>40%</b>Agribusiness</button><button style=\"flex:35\" class=\"ds-re\" aria-pressed=\"false\"><b>35%</b>Real estate</button><button style=\"flex:20\" class=\"ds-wc\" aria-pressed=\"false\"><b>20%</b>Working capital</button><button style=\"flex:5\" class=\"ds-rd\" aria-pressed=\"false\" aria-label=\"Research and development 5%\"></button></div></div><p class=\"ds-out\"><b>Agribusiness</b><span class=\"ds-amt\">40% · $400,000</span><span>Crop farming, agricultural development and food production.</span></p>",
+      "css": ".ds-frame{position:relative;padding:30px 0}.ds-frame::before,.ds-frame::after{content:\"\";position:absolute;left:0;right:0;height:16px;background:#22392d linear-gradient(#c39a4b,#c39a4b) top/100% 1.5px no-repeat}.ds-frame::before{top:0}.ds-frame::after{bottom:0}.ds-cloth{display:flex;height:132px;gap:3px}.ds-cloth button{position:relative;border:0;cursor:pointer;text-align:left;display:flex;flex-direction:column;justify-content:flex-end;padding:14px 16px;color:#eef1ea;font:600 .92rem 'Public Sans',system-ui,sans-serif;min-width:0}.ds-cloth button::before{content:\"\";position:absolute;inset:0;pointer-events:none;background:repeating-linear-gradient(135deg,rgba(255,255,255,.07) 0 2px,transparent 2px 6px)}.ds-cloth button::after{content:\"\";position:absolute;inset:0;pointer-events:none;opacity:0;transition:opacity .3s cubic-bezier(.16,1,.3,1);background:repeating-linear-gradient(90deg,rgba(243,241,233,.7) 0 1px,rgba(243,241,233,.18) 1px 7px)}.ds-sel button[aria-pressed=false]::after{opacity:1}.ds-cloth button[aria-pressed=true]{box-shadow:inset 0 0 0 3px #fbfaf6}.ds-cloth b{font:800 2rem/1 'Bricolage Grotesque','Trebuchet MS',sans-serif;letter-spacing:-.03em}.ds-agri{background:#3f6b50}.ds-re{background:#c39a4b;color:#1f2a23!important}.ds-wc{background:#9a3f34}.ds-rd{background:#22392d;padding:0!important}.ds-cloth button:focus-visible{outline:3px solid #fbfaf6;outline-offset:-3px}.ds-out{display:grid;grid-template-columns:auto auto 1fr;gap:4px 20px;align-items:baseline;margin:20px 0 0;padding:16px 0;border-top:1px solid #d3cfbf;border-bottom:1px solid #d3cfbf;font-family:'Public Sans',system-ui,sans-serif}.ds-out b{font:700 1.2rem 'Bricolage Grotesque',sans-serif}.ds-amt{font-weight:700;color:#3f6b50}.ds-out span:last-child{color:#535e57}"
+    },
+    {
+      "name": "Ruled List",
+      "kind": "card",
+      "description": "Replaces card grids: icon, title and muted text in rows under a forest rule.",
+      "html": "<ul class=\"ds-ruled\"><li><svg class=\"ds-ric\" viewBox=\"0 0 24 24\"><circle cx=\"12\" cy=\"12\" r=\"9\"/></svg><h3>Owned by the team</h3><p>Each shop is set up as a cooperative, so the people who work there build ownership and share in the profits.</p></li><li><svg class=\"ds-ric ds-o\" viewBox=\"0 0 24 24\"><circle cx=\"12\" cy=\"12\" r=\"9\"/></svg><h3>Customer-members</h3><p>Customers can join as members and receive member benefits.</p></li></ul>",
+      "css": ".ds-ruled{list-style:none;margin:0;padding:0;border-top:1.5px solid #22392d;font-family:'Public Sans',system-ui,sans-serif}.ds-ruled li{display:grid;grid-template-columns:44px 1fr;gap:4px 18px;padding:22px 0;border-bottom:1px solid #d3cfbf}.ds-ric{grid-row:span 2;width:28px;height:28px;fill:none;stroke:#3f6b50;stroke-width:1.7}.ds-o{stroke:#7f6123}.ds-ruled h3{margin:0;font:700 1.2rem/1.2 'Bricolage Grotesque',sans-serif;color:#1f2a23}.ds-ruled p{margin:0;color:#535e57;font-size:.98rem}"
+    },
+    {
+      "name": "Back to Top",
+      "kind": "button",
+      "refersTo": "back-to-top",
+      "description": "Fixed forest circle; the one floating control, with the floating-control shadow.",
+      "html": "<button class=\"ds-totop\" type=\"button\" aria-label=\"Back to top\"><svg viewBox=\"0 0 24 24\" aria-hidden=\"true\"><path d=\"M12 19V5M6 11l6-6 6 6\"/></svg></button>",
+      "css": ".ds-totop{width:48px;height:48px;display:grid;place-items:center;background:#22392d;color:#eef1ea;border:0;border-radius:50%;box-shadow:0 6px 16px rgba(34,57,45,.3);cursor:pointer;transition:background .2s}.ds-totop svg{width:22px;height:22px;fill:none;stroke:currentColor;stroke-width:1.7;stroke-linecap:round;stroke-linejoin:round}.ds-totop:hover{background:#3f6b50}.ds-totop:focus-visible{outline:3px solid #c39a4b;outline-offset:3px}"
+    },
+    {
+      "name": "Zoomable Image",
+      "kind": "custom",
+      "refersTo": "zoom-disc",
+      "description": "Screenshot that opens in the lightbox; a paper zoom disc marks it. Only where real screenshots exist.",
+      "html": "<button class=\"ds-zoom\" type=\"button\" aria-label=\"View larger: dashboard\"><span class=\"ds-img\"></span><span class=\"ds-zi\" aria-hidden=\"true\"><svg viewBox=\"0 0 24 24\"><path d=\"M14 4h6v6M10 20H4v-6M20 4l-7 7M4 20l7-7\"/></svg></span></button>",
+      "css": ".ds-zoom{position:relative;display:block;width:100%;padding:0;border:0;background:none;cursor:zoom-in}.ds-img{display:block;aspect-ratio:16/10;background:#e9e6d9}.ds-zi{position:absolute;right:12px;bottom:12px;width:40px;height:40px;display:grid;place-items:center;background:rgba(251,250,246,.92);color:#22392d;border-radius:50%;box-shadow:0 2px 8px rgba(20,32,25,.25)}.ds-zi svg{width:20px;height:20px;fill:none;stroke:currentColor;stroke-width:1.7;stroke-linecap:round;stroke-linejoin:round}.ds-zoom:focus-visible{outline:3px solid #c39a4b;outline-offset:3px}"
+    }
+  ],
+  "narrative": {
+    "northStar": "The Cloth Still on the Loom",
+    "overview": "The site is a length of unbleached cotton with tibeb woven into it. Everything that is decided (funded phases, the two first sectors, the capital split) appears as woven cloth: forest ground carrying a band of ochre diamonds, madder chevrons and green zigzags. Everything still planned stays as bare warp: fine vertical forest lines on a pale cotton ground, or a dashed outline. The visitor reads the plan's sequence from the material itself, not from badges or labels.\n\nThe palette is the source artifact's green, gold and red on white cloth, deliberately muted: sage-forest instead of flag green, ochre instead of yellow gold, madder instead of scarlet, on a warm off-white instead of pure white. Density is calm and documentary: wide margins, ruled lists, generous section breathing room, tabular numbers. Structure comes from rules, bands and threads, never from boxes floating on a background.\n\nType pairs a characterful grotesque (Bricolage Grotesque, tight and heavy at display sizes) with a civic, plain-spoken sans (Public Sans) for reading. Reveals have one grammar: weaving. Cloth (bands, passes, the allocation cloth, the mark's tibeb) is laid down left-to-right or top-to-bottom with a clip-path, as if a pass of the shuttle wove it; the text and blocks that sit on the cloth settle into place with a short rise. Interaction is quiet and material: a chosen share stays woven while the rest of the cloth falls back to bare warp; a filter unweaves the threads it is not about. Selection never fades text or lifts a stripe.",
+    "keyCharacteristics": [
+      "Tibeb bands are the only ornament and the primary divider; they edge the header, the contact block, the footer, statements, images and the allocation cloth.",
+      "Woven versus bare warp encodes decided versus planned, everywhere it appears.",
+      "Ruled lists and hairline columns instead of card grids.",
+      "Forest is the structural ink; ochre, madder and green appear as thread colours and status accents, not as large fills (except in the allocation cloth, where they are data).",
+      "Flat, square-ish surfaces (3px corners); circles only where an object is round by meaning (the loom beam, route markers, floating round controls).",
+      "The brand mark is made of the same cloth: a forest tile, an ochre \"7\" and a tibeb band, so identity and world are one material."
+    ],
+    "rules": [
+      {
+        "name": "The Thread Rule",
+        "body": "Ochre, madder and green are thread colours. They appear in narrow amounts (bands, numerals, icons, a 2–3px underline, a faint row tint) except where a chart makes them data. No section is ever filled with ochre or madder.",
+        "section": "colors"
+      },
+      {
+        "name": "The Woven-Means-Decided Rule",
+        "body": "A woven fill (forest or green with tibeb edges, or the tibeb-v pattern) marks something funded or starting first. Bare warp (fine vertical lines at forest 28–30% alpha over cotton-2, or a 1.5px dashed forest outline at 45%) marks what is planned for later. Never use the woven treatment for decoration on something undecided.",
+        "section": "colors"
+      },
+      {
+        "name": "The Sentence-Case Rule",
+        "body": "Labels are small, semibold and sentence case with zero letter-spacing. No uppercase tracked microcopy anywhere.",
+        "section": "typography"
+      },
+      {
+        "name": "The Figures-Speak-Display Rule",
+        "body": "Every money figure, percentage and numeral is set in Bricolage Grotesque at 700–800 with tabular numerals. Body copy never carries the plan's numbers at display weight.",
+        "section": "typography"
+      },
+      {
+        "name": "The Cloth-Not-Paper Rule",
+        "body": "No card shadows, no floating panels in content. If a surface needs separation, give it a tibeb edge, a forest top rule or a cotton/paper ground change. A shadow is earned only by something that actually hovers over the page.",
+        "section": "elevation"
+      }
+    ],
+    "dos": [
+      "**Do** separate and edge major surfaces with the tibeb band (10px, 18px, or the 32px wide band at the contact and footer boundaries) or a 1.5px forest top rule.",
+      "**Do** mark decided things as woven and planned things as bare warp, and keep that mapping consistent across loom, threads, phases and roadmap.",
+      "**Do** set every money figure and percentage in Bricolage Grotesque with tabular numerals.",
+      "**Do** use ochre-ink (not ochre) for any ochre text on cotton or paper.",
+      "**Do** keep reveals woven: cloth draws in with a clip-path, content on it rises 10–18px and fades, all on the house ease `cubic-bezier(.16,1,.3,1)`; state changes stay short fades and small nudges. Gate page motion behind `.motion`, reveal only what starts below the fold, and show the finished state under reduced motion, automation and print.",
+      "**Do** unweave rather than remove or fade when filtering or selecting: what is not chosen falls back to bare warp and muted headings while its text stays at full opacity, so the cloth keeps its shape and stays legible.",
+      "**Do** make selection an explicit toggle (press to choose, press again to clear), starting from nothing selected with a hint; hover and focus never select.",
+      "**Do** give every tap target at least 44px on touch screens and drop hover-only movement there.",
+      "**Do** keep the status disclaimer visible near the top of every page.",
+      "**Do** pick font sizes from the typography tokens; a near-miss size (0.88 for 0.85, 0.9 or 0.95 for 0.92) is drift, not a new step."
+    ],
+    "donts": [
+      "**Don't** build card grids with shadows or rounded boxes; use ruled lists, bands and threads.",
+      "**Don't** put a shadow on anything that does not actually float over the page.",
+      "**Don't** hide anything visible on arrival behind a reveal, or animate page content without the `.motion` gate.",
+      "**Don't** fill sections or large areas with ochre or madder outside a data chart.",
+      "**Don't** use saturated flag green, yellow or red; the threads stay muted.",
+      "**Don't** use pure white as a surface or text colour; on forest the lightest text is on-forest. The only white in the system is the 7% weave sheen on allocation stripes.",
+      "**Don't** use uppercase tracked labels or eyebrow text above headings.",
+      "**Don't** apply the woven treatment to a sector or phase that is not funded or starting first.",
+      "**Don't** redraw, recolour or rasterise the woven \"7\" mark, and don't bring back the retired `assets/logo.png`."
+    ]
+  }
+}

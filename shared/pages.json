@@ -1,0 +1,53 @@
+{
+  "/": {
+    "title": "7MD Corporation · A diversified corporation for the United States and Ethiopia",
+    "description": "The preliminary business and investment plan of 7MD Corporation: seven sectors, two first priorities, a $1,000,000 founder capital plan and a four-phase roadmap."
+  },
+  "/sectors": {
+    "title": "Seven sectors · 7MD Corporation",
+    "description": "The seven strategic business sectors of 7MD Corporation."
+  },
+  "/agribusiness": {
+    "title": "Agribusiness · 7MD Corporation",
+    "description": "Agribusiness and farm development: 40% of 7MD initial capital, with priority in Ethiopia."
+  },
+  "/real-estate": {
+    "title": "Real estate · 7MD Corporation",
+    "description": "Real estate: 35% of 7MD initial capital, focused on residential development and investment."
+  },
+  "/health": {
+    "title": "Health · 7MD Corporation",
+    "description": "The 7MD health sector vision, including the Ethiopia Medical Smart City."
+  },
+  "/education": {
+    "title": "Education · 7MD Corporation",
+    "description": "The 7MD education sector vision."
+  },
+  "/community": {
+    "title": "Community programs · 7MD Corporation",
+    "description": "Community-centered ventures and programs in the 7MD plan."
+  },
+  "/capital": {
+    "title": "Capital and shares · 7MD Corporation",
+    "description": "How the first $1,000,000 of 7MD Corporation is allocated, and the proposed share structure."
+  },
+  "/roadmap": {
+    "title": "Roadmap · 7MD Corporation",
+    "description": "The four-phase implementation strategy of 7MD Corporation."
+  },
+  "/thanks": {
+    "title": "Enquiry sent · 7MD Corporation",
+    "description": "Your enquiry has been sent to 7MD Corporation.",
+    "unlisted": true
+  },
+  "/admin": {
+    "title": "Enquiries · 7MD admin",
+    "description": "7MD enquiry inbox.",
+    "unlisted": true
+  },
+  "404": {
+    "title": "Page not found · 7MD Corporation",
+    "description": "This page could not be found.",
+    "unlisted": true
+  }
+}

@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 200" preserveAspectRatio="xMidYMid slice" role="img" aria-label="A jebena coffee pot and small cups from the Ethiopian coffee ceremony">
+<rect width="300" height="200" fill="#3f6b50"/><circle cx="150" cy="104" r="88" fill="#c39a4b"/>
+<path d="M112 112C78 104 82 62 138 66" stroke="#2a1a12" stroke-width="8" fill="none" stroke-linecap="round"/><path d="M190 112L224 76" stroke="#2a1a12" stroke-width="9" stroke-linecap="round"/>
+<circle cx="150" cy="126" r="46" fill="#2a1a12"/><rect x="140" y="48" width="20" height="44" fill="#2a1a12"/><ellipse cx="150" cy="48" rx="15" ry="5" fill="#2a1a12"/>
+<path d="M118 118h64M124 132h52" stroke="#c39a4b" stroke-width="2.500" stroke-dasharray="5 5"/>
+<ellipse cx="150" cy="176" rx="40" ry="8" fill="#c4985e"/><ellipse cx="150" cy="174" rx="26" ry="4" fill="#6e4a2c"/>
+<g fill="#fff"><path d="M34 164h28l-4 20H38z"/><path d="M238 164h28l-4 20h-20z"/></g><path d="M36 171h24M240 171h24" stroke="#9a3f34" stroke-width="3"/>
+<path d="M48 154c-5-7 5-9 0-17M252 154c-5-7 5-9 0-17" stroke="#fff" stroke-width="2.500" fill="none" stroke-linecap="round" opacity=".8"/>
+</svg>

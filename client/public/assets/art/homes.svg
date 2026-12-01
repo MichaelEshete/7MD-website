@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 300" preserveAspectRatio="xMidYMid slice" role="img" aria-label="A row of new family homes with trees and green hills behind">
+<rect width="600" height="300" fill="#dcc189"/><circle cx="500" cy="64" r="36" fill="#b65a3c"/>
+<polygon points="0,170 120,110 260,165 400,100 600,170 600,300 0,300" fill="#5f8a68"/>
+<rect x="0" y="236" width="600" height="64" fill="#3f6b50"/><rect x="0" y="262" width="600" height="14" fill="#22392d"/>
+<g><rect x="50" y="150" width="130" height="90" fill="#f3f1e9"/><polygon points="36,152 115,92 194,152" fill="#9a3f34"/><rect x="100" y="190" width="30" height="50" fill="#22392d"/><rect x="64" y="170" width="24" height="24" fill="#cfd9c8"/><rect x="142" y="170" width="24" height="24" fill="#cfd9c8"/></g>
+<g><rect x="230" y="120" width="140" height="120" fill="#f0efe6"/><polygon points="216,122 300,58 384,122" fill="#22392d"/><rect x="284" y="186" width="32" height="54" fill="#6e4a2c"/><rect x="246" y="140" width="26" height="26" fill="#cfd9c8"/><rect x="328" y="140" width="26" height="26" fill="#cfd9c8"/><rect x="246" y="186" width="26" height="26" fill="#cfd9c8"/><rect x="328" y="186" width="26" height="26" fill="#cfd9c8"/></g>
+<g><rect x="420" y="150" width="130" height="90" fill="#f3f1e9"/><polygon points="406,152 485,92 564,152" fill="#c4985e"/><rect x="470" y="190" width="30" height="50" fill="#22392d"/><rect x="434" y="170" width="24" height="24" fill="#cfd9c8"/><rect x="512" y="170" width="24" height="24" fill="#cfd9c8"/></g>
+<g fill="#2d5240"><circle cx="205" cy="205" r="22"/><circle cx="398" cy="205" r="22"/></g><path d="M205 240v-26M398 240v-26" stroke="#3b2a17" stroke-width="5"/>
+</svg>
