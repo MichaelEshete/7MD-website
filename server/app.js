@@ -60,14 +60,14 @@ function createApp({ config, db, mail, log = console, defer = () => {} }) {
   app.use(compression());
 
   // Health check for load balancers / Docker: up only while MongoDB is reachable.
-  app.get('/healthz', (req, res) => {
-    if (db.isUp()) return res.json({ ok: true });
+  app.get('/healthz', async (req, res) => {
+    if (db.isUp() || (db.waitUntilUp && await db.waitUntilUp(3000))) return res.json({ ok: true });
     res.status(503).json({ ok: false });
   });
 
   // ---- API ----
-  app.use('/api', (req, res, next) => {
-    if (db.isUp()) return next();
+  app.use('/api', async (req, res, next) => {
+    if (db.isUp() || (db.waitUntilUp && await db.waitUntilUp())) return next();
     res.status(503).json({ ok: false, error: 'The service is starting up or temporarily unavailable. Please try again shortly.' });
   });
   app.use('/api/enquiries', enquiriesRouter({ config, mail, log, defer }));

@@ -274,3 +274,17 @@ test('IP and browser details are erased after the retention period', async () =>
     assert.strictEqual(await Enquiry.countDocuments({ ip: { $exists: true } }), 1);
   } finally { await t.close(); }
 });
+
+test('API requests wait briefly for a dropped database connection instead of failing at once', async () => {
+  const realIsUp = db.isUp;
+  let up = false;
+  db.isUp = () => up || false;
+  const t = await boot();
+  try {
+    setTimeout(() => { up = true; }, 300); // the connection comes back while the request waits
+    const started = Date.now();
+    const r = await postJson(t.base, good);
+    assert.strictEqual(r.status, 201);
+    assert.ok(Date.now() - started >= 250, 'the request really waited for the connection');
+  } finally { db.isUp = realIsUp; await t.close(); }
+});

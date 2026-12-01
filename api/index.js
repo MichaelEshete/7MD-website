@@ -14,6 +14,7 @@ const app = createApp({ config, db, mail, defer: waitUntil });
 let connecting = null;
 function ensureDb() {
   if (db.isUp()) return Promise.resolve();
+  // A connection made earlier reconnects by itself; the /api routes wait for it (db.waitUntilUp).
   if (!connecting) connecting = db.connect(config.mongoUri).catch((e) => { connecting = null; throw e; });
   return connecting;
 }
