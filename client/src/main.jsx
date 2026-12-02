@@ -15,3 +15,15 @@ createRoot(document.getElementById('root')).render(
     </BrowserRouter>
   </StrictMode>,
 );
+
+// Fade out the loading screen in index.html once the site has drawn and its fonts are in
+// (held for at least ~0.6s so it never just flickers).
+const boot = document.getElementById('boot');
+if (boot) {
+  const fonts = Promise.race([document.fonts?.ready, new Promise((r) => setTimeout(r, 1500))]);
+  const minimum = new Promise((r) => setTimeout(r, Math.max(0, 600 - performance.now())));
+  Promise.all([fonts, minimum]).then(() => requestAnimationFrame(() => {
+    boot.classList.add('done');
+    setTimeout(() => boot.remove(), 450);
+  }));
+}

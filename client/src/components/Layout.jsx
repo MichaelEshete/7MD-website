@@ -4,6 +4,7 @@ import Header from './Header.jsx';
 import Footer from './Footer.jsx';
 import Contact from './Contact.jsx';
 import Icon from './Icon.jsx';
+import PageLoader from './PageLoader.jsx';
 import useWovenReveals from '../lib/useWovenReveals.js';
 import PAGES from '../../../shared/pages.json';
 
@@ -73,6 +74,7 @@ export default function Layout() {
       {withContact(location.pathname) && <Contact />}
       <Footer />
       <ToTop />
+      <PageLoader pathname={location.pathname} />
     </>
   );
 }

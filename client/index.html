@@ -23,8 +23,29 @@
 <link rel="apple-touch-icon" href="/assets/apple-touch-icon.png">
 <link rel="preload" href="/assets/fonts/bricolage-grotesque-latin.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="/assets/fonts/public-sans-latin.woff2" as="font" type="font/woff2" crossorigin>
+<style>
+/* Loading screen: the logo and a running thread, shown until the site is ready (removed by main.jsx). */
+#boot{position:fixed;inset:0;z-index:60;display:grid;place-items:center;background:#f3f1e9;transition:opacity .4s cubic-bezier(.16,1,.3,1)}
+[data-theme=dark] #boot{background:#121a15}
+#boot.done{opacity:0;pointer-events:none}
+#boot .in{display:flex;flex-direction:column;align-items:center;gap:26px;animation:boot-in .7s cubic-bezier(.16,1,.3,1) both}
+#boot img{width:min(250px,64vw);height:auto}
+#boot .dk,[data-theme=dark] #boot .lt{display:none}
+[data-theme=dark] #boot .dk{display:block}
+#boot .thread{position:relative;width:min(180px,46vw);height:3px;border-radius:3px;overflow:hidden;background:rgba(34,57,45,.14)}
+[data-theme=dark] #boot .thread{background:rgba(214,226,216,.16)}
+#boot .thread::after{content:"";position:absolute;inset:0;width:45%;border-radius:3px;background:linear-gradient(90deg,#2f6a43,#c39a4b,#9a3f34);animation:boot-run 1.1s cubic-bezier(.65,0,.35,1) infinite}
+@keyframes boot-in{from{opacity:0;transform:translateY(10px)}}
+@keyframes boot-run{from{transform:translateX(-100%)}to{transform:translateX(225%)}}
+@media (prefers-reduced-motion:reduce){#boot,#boot *,#boot .thread::after{animation:none!important;transition:none!important}}
+</style>
 </head>
 <body>
+<div id="boot" role="status" aria-label="Loading 7MD Corporation"><div class="in">
+<img class="lt" src="/assets/logo.svg" alt="" width="250" height="87">
+<img class="dk" src="/assets/logo-on-dark.svg" alt="" width="250" height="104">
+<span class="thread"></span>
+</div></div>
 <div id="root"></div>
 <noscript><p style="font:16px/1.5 system-ui,sans-serif;padding:24px;max-width:60ch">The 7MD Corporation website needs JavaScript to display. Please enable it, or open this page in another browser.</p></noscript>
 <script type="module" src="/src/main.jsx"></script>
