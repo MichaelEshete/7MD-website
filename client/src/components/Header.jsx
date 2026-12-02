@@ -50,7 +50,8 @@ export default function Header() {
     <header className={`no-print sticky top-0 z-20 border-b border-line bg-paper/95 backdrop-blur-sm transition-shadow duration-300 [view-transition-name:site-top] ${scrolled ? 'shadow-[0_6px_18px_rgba(34,57,45,.1)]' : ''}`}>
       <div className="bg-tibeb h-2.5" />
       <div className="wrap flex min-h-[72px] items-center gap-3 md:gap-7">
-        <HeaderLogo />
+        {/* the logo builds itself again on every page change */}
+        <HeaderLogo key={pathname} />
         <nav className="ml-auto hidden items-center gap-1 md:flex" aria-label="Main">
           {MAIN_NAV.map((l) => <NavLink key={l.to} to={l.to} end className={navLink}>{l.label}</NavLink>)}
           <ThemeToggle className="ml-1" />

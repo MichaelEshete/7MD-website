@@ -174,14 +174,6 @@
   .motion .logo-anim .mk-b4 { animation-delay: .36s; } .motion .logo-anim .mk-b5 { animation-delay: .43s; } .motion .logo-anim .mk-b6 { animation-delay: .5s; }
   .motion .logo-anim .mk-arc { animation: weave .6s var(--ease-loom) both; }
 
-  /* page-change loader: the same build, quicker, over a running thread */
-  .motion .page-loader .mk-b, .motion .page-loader .mk-t { animation-duration: .45s; }
-  .motion .page-loader .mk-b1 { animation-delay: 0s; } .motion .page-loader .mk-b2 { animation-delay: .04s; }
-  .motion .page-loader .mk-b3, .motion .page-loader .mk-t { animation-delay: .08s; }
-  .motion .page-loader .mk-b4 { animation-delay: .12s; } .motion .page-loader .mk-b5 { animation-delay: .16s; } .motion .page-loader .mk-b6 { animation-delay: .2s; }
-  .motion .page-loader .mk-arc { animation-duration: .4s; }
-  .loader-thread { position: relative; width: 150px; height: 3px; border-radius: 3px; overflow: hidden; background: var(--color-warp); }
-  .loader-thread::after { content: ""; position: absolute; inset: 0; width: 45%; border-radius: 3px; background: linear-gradient(90deg, var(--color-logo-green), var(--color-ochre), var(--color-madder)); animation: thread-run .65s cubic-bezier(.65, 0, .35, 1) both; }
 
   /* woven reveals: added only to content that starts below the fold (see useWovenReveals) */
   .motion .rv { opacity: 0; transform: translateY(18px); transition: opacity .7s var(--ease-loom), transform .8s var(--ease-loom); }
@@ -213,7 +205,6 @@
 @keyframes weave { from { clip-path: inset(0 100% 0 0); } to { clip-path: inset(0); } }
 @keyframes shuttle { 0% { opacity: 0; transform: translateX(0); } 6% { opacity: 1; } 85% { opacity: 1; } 100% { opacity: 0; transform: translateX(var(--run, 500px)); } }
 @keyframes rise { from { transform: scaleY(0); } }
-@keyframes thread-run { from { transform: translateX(-100%); } to { transform: translateX(225%); } }
 
 @media (prefers-reduced-motion: reduce) {
   *, *::before, *::after { transition: none !important; animation: none !important; scroll-behavior: auto !important; }
